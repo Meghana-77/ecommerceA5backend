@@ -22,7 +22,7 @@ const limiter = rateLimit({
   standardHeaders:'draft-8',
   legacyHeaders: false,
   ipv6Subnet: 56,
-  
+
 });
 app.use(limiter);
 app.use(express.json());
